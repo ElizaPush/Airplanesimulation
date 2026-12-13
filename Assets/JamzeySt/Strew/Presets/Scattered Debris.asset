@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1be3cadd5a43459e987a7b31f49714fd, type: 3}
+  m_Name: Scattered Debris
+  m_EditorClassIdentifier: 
+  Palette: {fileID: 0}
+  PaletteGroup: 
+  Radius: 3
+  Density: 0.8
+  Spacing: 0.4
+  AlignToNormal: 1
+  RandomRotation: 1
+  ScaleMin: 0.8
+  ScaleMax: 1.2
+  Tint: 0
+  TintA: {r: 1, g: 1, b: 1, a: 1}
+  TintB: {r: 1, g: 1, b: 1, a: 1}
+  SlopeMin: 0
+  SlopeMax: 60
+  UseHeight: 0
+  HeightMin: -100
+  HeightMax: 100
+  LandOnPainted: 1
+  GroupInParent: 1
+  Layers: -1

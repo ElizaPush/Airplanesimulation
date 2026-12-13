@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a5b2874c97d84e14abf0a4d827850899
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 427222
+  packageName: "Strew \u2013 Prop Placement, Scatter Brush & Level Dressing"
+  packageVersion: 1.0.0
+  assetPath: Assets/JamzeySt/Strew/Demo/Textures/StrewDemo_Grass.terrainlayer
+  uploadId: 1044350

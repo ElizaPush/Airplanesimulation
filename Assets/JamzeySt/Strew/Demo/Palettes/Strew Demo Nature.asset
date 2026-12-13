@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ba133edd3a10d64594f81a5cee596ae, type: 3}
+  m_Name: Strew Demo Nature
+  m_EditorClassIdentifier: 
+  m_Entries:
+  - Prefab: {fileID: 3272217457625718377, guid: 5fe21dc60f57a8b40852fb058ab0eef1, type: 3}
+    Weight: 1
+    Group: Bushes
+    Linked: 1
+  - Prefab: {fileID: 528279612913231839, guid: 9797cb6fecec8a946a369eb155698c3f, type: 3}
+    Weight: 1
+    Group: Bushes
+    Linked: 1
+  - Prefab: {fileID: 5229149439585955866, guid: 0276f4f722af8504f9219a46f77fab98, type: 3}
+    Weight: 1
+    Group: Ground Cover
+    Linked: 1
+  - Prefab: {fileID: 5094028764204966732, guid: 342c1754a11f9d94981a8809088c9026, type: 3}
+    Weight: 1
+    Group: Ground Cover
+    Linked: 1
+  - Prefab: {fileID: 5678500977324111395, guid: 0725ddeb4e7940748a8f7cfa9eb54dcc, type: 3}
+    Weight: 3
+    Group: Ground Cover
+    Linked: 1
+  - Prefab: {fileID: 6746188144841032596, guid: f7e3763249eae3b4185c146f78828fd5, type: 3}
+    Weight: 3
+    Group: Ground Cover
+    Linked: 1
+  - Prefab: {fileID: 6910805375577280881, guid: 66fa6899fbb7ce248831780968194f90, type: 3}
+    Weight: 1
+    Group: Mushrooms
+    Linked: 1
+  - Prefab: {fileID: 194574221333215469, guid: 0ac40e0b77bcd124a91aae08eed66309, type: 3}
+    Weight: 1
+    Group: Mushrooms
+    Linked: 1
+  - Prefab: {fileID: 1271838441675128343, guid: 66f61ab6d56875647987cbdda20cd3de, type: 3}
+    Weight: 0.3
+    Group: Rocks
+    Linked: 1
+  - Prefab: {fileID: 2490600719721848489, guid: e1625243161b7e842a5152f0d758a514, type: 3}
+    Weight: 1.5
+    Group: Rocks
+    Linked: 1
+  - Prefab: {fileID: 2395427389290743490, guid: 608da89248150bc4b88effe300ff2808, type: 3}
+    Weight: 1
+    Group: Rocks
+    Linked: 1
+  - Prefab: {fileID: 6385886186670433632, guid: 96c174c923723a54593c6fb7bc0f3dd5, type: 3}
+    Weight: 1
+    Group: Rocks
+    Linked: 1
+  - Prefab: {fileID: 6392524975300719522, guid: a6d772b99d0887744afd4be176bee03a, type: 3}
+    Weight: 1
+    Group: Rocks
+    Linked: 1
+  - Prefab: {fileID: 4743346494361543532, guid: a4dc29f2dbbc00947a0d71ea334aaf66, type: 3}
+    Weight: 1
+    Group: Trees
+    Linked: 1
+  - Prefab: {fileID: 7558578304596821190, guid: fc373b61dca9eda449dbe698d005ec79, type: 3}
+    Weight: 1
+    Group: Trees
+    Linked: 1
+  - Prefab: {fileID: 599382075540084246, guid: e96075612c642344b99c22d008fa2b3d, type: 3}
+    Weight: 1
+    Group: Trees
+    Linked: 1
+  - Prefab: {fileID: 822981029398557719, guid: 5903d99c052262844959946d7ffac23c, type: 3}
+    Weight: 1
+    Group: Trees
+    Linked: 1
+  m_Groups:
+  - Bushes
+  - Ground Cover
+  - Mushrooms
+  - Rocks
+  - Trees
+  m_FolderGuid: 70673bdd48234c14489a3017b570d6ee
+  m_IncludeSubfolders: 1
+  m_SubfoldersAsGroups: 1
+  m_AutoSync: 1

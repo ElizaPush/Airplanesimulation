@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ba133edd3a10d64594f81a5cee596ae, type: 3}
+  m_Name: Strew Demo Stamps
+  m_EditorClassIdentifier: 
+  m_Entries:
+  - Prefab: {fileID: 7036740573027687115, guid: d73eb2cd6821c684abaebb62c82fafcf, type: 3}
+    Weight: 1
+    Group: Stamps
+    Linked: 0
+  - Prefab: {fileID: 7417977536752770830, guid: ac8fef093cd814a4892841f31aae6d81, type: 3}
+    Weight: 1
+    Group: Stamps
+    Linked: 0
+  - Prefab: {fileID: 7202109625747743167, guid: b271f6b58d48f7b48bf600a97549d292, type: 3}
+    Weight: 1
+    Group: Stamps
+    Linked: 0
+  m_Groups:
+  - Stamps
+  m_FolderGuid: 
+  m_IncludeSubfolders: 1
+  m_SubfoldersAsGroups: 1
+  m_AutoSync: 1

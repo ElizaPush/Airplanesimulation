@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e3a0ce9f78ee48a4584577a03a7d630a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 427222
+  packageName: "Strew \u2013 Prop Placement, Scatter Brush & Level Dressing"
+  packageVersion: 1.0.0
+  assetPath: Assets/JamzeySt/Strew/Demo/Materials/StrewDemo_Rust.mat
+  uploadId: 1044350

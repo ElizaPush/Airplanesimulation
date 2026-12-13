@@ -1,0 +1,14 @@
+{
+    "name": "JamzeySt.Strew.Runtime",
+    "rootNamespace": "JamzeySt.Strew",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

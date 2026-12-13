@@ -1,0 +1,20 @@
+{
+    "name": "JamzeySt.Strew.Demo.Editor",
+    "rootNamespace": "JamzeySt.Strew.Demo.Editor",
+    "references": [
+        "JamzeySt.Strew.Runtime",
+        "JamzeySt.Strew.Editor",
+        "JamzeySt.Strew.Demo"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

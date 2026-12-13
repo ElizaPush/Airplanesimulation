@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ba133edd3a10d64594f81a5cee596ae, type: 3}
+  m_Name: Strew Demo Build
+  m_EditorClassIdentifier: 
+  m_Entries:
+  - Prefab: {fileID: 6975887664927890421, guid: f4ff70b1e32c1fc4aa41aa2e1fbc114d, type: 3}
+    Weight: 1
+    Group: Lights
+    Linked: 0
+  - Prefab: {fileID: 4780396277792740283, guid: 891772c7192c6844a945e5fee5c0b493, type: 3}
+    Weight: 1
+    Group: Lights
+    Linked: 0
+  - Prefab: {fileID: 4013972097610186462, guid: 6c28acfc180bb0345b4aa240d65dc468, type: 3}
+    Weight: 1
+    Group: Lights
+    Linked: 0
+  - Prefab: {fileID: 331652785065395203, guid: 679f5a5187ce58a41b874422890accdb, type: 3}
+    Weight: 1
+    Group: Lights
+    Linked: 0
+  - Prefab: {fileID: 6825390583010616235, guid: 8ebff98d954ea6245a12fff3639f0313, type: 3}
+    Weight: 1
+    Group: Fence
+    Linked: 0
+  - Prefab: {fileID: 189259446717900881, guid: 315afd328a809d544b0585d23f211cbf, type: 3}
+    Weight: 1
+    Group: Fence
+    Linked: 0
+  - Prefab: {fileID: 3464426132996028935, guid: f5be12033d98ae54a83dc01e4fa9e3ad, type: 3}
+    Weight: 1
+    Group: Modular
+    Linked: 0
+  - Prefab: {fileID: 5090442480255095215, guid: c42b3717be048d145be45dd45e34b7ac, type: 3}
+    Weight: 1
+    Group: Modular
+    Linked: 0
+  - Prefab: {fileID: 2068883027667344555, guid: ce3c1aff85130b04991794ca9067c0bf, type: 3}
+    Weight: 1
+    Group: Modular
+    Linked: 0
+  m_Groups:
+  - Lights
+  - Fence
+  - Modular
+  m_FolderGuid: 
+  m_IncludeSubfolders: 1
+  m_SubfoldersAsGroups: 1
+  m_AutoSync: 1

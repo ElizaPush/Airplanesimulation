@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5738973786de463eabcf13e48cab9077
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 427222
+  packageName: "Strew \u2013 Prop Placement, Scatter Brush & Level Dressing"
+  packageVersion: 1.0.0
+  assetPath: Assets/JamzeySt/Strew/Demo/Editor/JamzeySt.Strew.Demo.Editor.asmdef
+  uploadId: 1044350
